@@ -13,7 +13,7 @@ layout: eachpost.njk
 
 It is easy to be caught up in ideas or prejudices of what we are. I am continuously troubled by folks under this vice. A lot of people identify themselves with titles that don't resemble their current affairs.
 
-How can you be a carpenter without handling and shaping wood? If you confess to be a writer— I must see your writings. Your life must testify of your titles.
+How can you be a carpenter without handling and shaping wood? If you confess to be a writer; I must see your writings. Your life must testify of your titles.
 
 Don't tell me you use to write a few years ago. Why then do you still call yourself one? If you have changed, your titles must not lag. It is easy to lie to ourselves, even concerning desired skills. An aspiring artist will call himself an artist without producing any noticeable painting. We have, as a society, accepted it. We focus on names and badges more than actions.
 
