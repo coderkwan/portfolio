@@ -1,22 +1,12 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Save yourself from fixing bugs</title>
-    <meta name="description" content=How we write code will determine how much we will have to fix bugs>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="/styles.css">
-    <link rel="stylesheet" href="/styles/blog.css">
-</head>
-
-
-<!-- Google tag (gtag.js) -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Save yourself from fixing bugs</title>
+  <meta name="description" content="Save yourself from fixing bugs">
+  <link rel="stylesheet" href="/styles.css">
+  <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV1BT9D6NB"></script>
 <script>
     window.dataLayer = window.dataLayer || [];
@@ -25,54 +15,34 @@
 
     gtag('config', 'G-BV1BT9D6NB');
 </script>
-
-
+</head>
 <body>
-    <main>
-        <nav class="navbar">
-            <a href="/" class="logo">
-                <img src="/assets/twitter-avater.webp" alt="Kwanele Gamedze - coderkwan" />
-            </a>
-            <div class="links">
-                <a href="/posts">Blog</a>
-                <a href="/projects">Projects</a>
-                <a href="/about">About</a>
-                <a href="/contact">Contact</a>
-            </div>
-            <div class="links">
-                <a href="https://github.com/coderkwan" target="_blank"><img src="/assets/github.png" alt="github" /></a>
-                <a href="https://linkedin.com/in/kwanelegamedze" target="_blank"><img src="/assets/linkedin.png"
-                        alt="linkedin" /></a>
-                <a href="https://twitter.com/coderkwan" target="_blank"><img src="/assets/twitter.png"
-                        alt="twitter" /></a>
-            </div>
-            <div class="menu_icon" id="menu_icon">
-                <img src="/assets/menu.png" alt="menu">
-            </div>
-            <div class="close_menu_icon" id="close_menu_icon">
-                <img src="/assets/close.png" alt="close menu">
-            </div>
-            <div id="mobile_nav">
-                <div class="mobile_links text">
-                    <a href="/posts">Blog</a>
-                    <a href="/projects">Projects</a>
-                    <a href="/about">About</a>
-                    <a href="/contact">Contact</a>
-                </div>
-                <div class="mobile_links social">
-                    <a href="https://github.com/coderkwan" target="_blank"><img src="/assets/github.png"
-                            alt="github" /></a>
-                    <a href="https://linkedin.com/in/kwanelegamedze" target="_blank"><img src="/assets/linkedin.png"
-                            alt="linkedin" /></a>
-                    <a href="https://twitter.com/coderkwan" target="_blank"><img src="/assets/twitter.png"
-                            alt="twitter" /></a>
-                </div>
-            </div>
-        </nav>
-        <section class="each-post-page">
+
+<header>
+  <a class="brand" href="/" aria-label="Kwanele home"><img src="/profile.webp" width="36" height="36" alt=""> Kwanele</a>
+  <nav aria-label="Main">
+    
+    <a href="/posts/" aria-current="true">Writing</a>
+    
+    <a href="/projects/" >Projects</a>
+    
+    <a href="/about/" >About</a>
+    
+    <a href="/now/" >Now</a>
+    
+    <a href="/contact/" >Contact</a>
+    
+  </nav>
+</header>
+<main class="posts detail">
+  
+  <a class="back" href="/posts/">← All writing</a>
+  
+  
+<section class="each-post-page">
             <div style="border-bottom: 1px solid gray; padding-bottom: 30px;">
                 <h1>Save yourself from fixing bugs</h1>
-<p><sup><em>24-09-2023</em><sup></p>
+<p><sup><em>24-09-2023</em></sup></p>
 <p>The most common cause of bugs in software is the lack of caution in initial development. We rush to make things work without considering possible downsides and different case scenarios.</p>
 <p>I sometimes find myself doing this a lot. Initially, I just hack to make sure the desired results are produced. And usually, this does not take a lot time.</p>
 <p>The problem comes when I have to add functionality to that code; It becomes very hard. And in most cases it means having to rewrite the entire logic, which will obviously take a lot time.</p>
@@ -93,24 +63,13 @@
                 </form>
             </div>
         </section>
-    </main>
-    <footer class="footer">
-        <div class="links">
-            <a href="/">Home</a>
-            <a href="/posts">Blog</a>
-            <a href="/projects">Projects</a>
-            <a href="/about">About</a>
-            <a href="/contact">Contact</a>
-        </div>
-        <div class="links">
-            <a href="https://github.com/coderkwan" target="_blank"><img src="/assets/github.png" alt="github" /></a>
-            <a href="https://linkedin.com/in/kwanelegamedze" target="_blank"><img src="/assets/linkedin.png"
-                    alt="linkedin" /></a>
-            <a href="https://twitter.com/coderkwan" target="_blank"><img src="/assets/twitter.png" alt="twitter" /></a>
-        </div>
-    </footer>
-    <script src="/script.js"></script>
-    <script src="/subscribe.js"></script>
-</body>
 
+
+</main>
+<footer>
+  <span>© Kwanele Gamedze</span>
+  <nav aria-label="Social"><a href="https://github.com/coderkwan">GitHub ↗</a><a href="https://linkedin.com/in/kwanelegamedze">LinkedIn ↗</a><a href="https://twitter.com/coderkwan">Twitter ↗</a></nav>
+</footer>
+
+</body>
 </html>

@@ -1,22 +1,12 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>There is more than just console.log();</title>
-    <meta name="description" content=Debugging javascript code shouldn&#39;t be hard.>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="/styles.css">
-    <link rel="stylesheet" href="/styles/blog.css">
-</head>
-
-
-<!-- Google tag (gtag.js) -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>There is more than just console.log();</title>
+  <meta name="description" content="Debugging javascript code shouldn&#39;t be hard.">
+  <link rel="stylesheet" href="/styles.css">
+  <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV1BT9D6NB"></script>
 <script>
     window.dataLayer = window.dataLayer || [];
@@ -25,24 +15,31 @@
 
     gtag('config', 'G-BV1BT9D6NB');
 </script>
-
-
+</head>
 <body>
-    <main>
-        <nav class="navbar">
-            <div class="links">
-                <a href="/">Home</a>
-                <a href="/posts">Blog</a>
-                <a href="/projects">Projects</a>
-                <a href="/about">About</a>
-                <a href="/contact">Contact</a>
-                <a href="https://github.com/coderkwan" target="_blank">Github</a>
-            </div>
-        </nav>
-        <section class="each-post-page">
-            <div style="border-bottom: 1px solid gray; padding-bottom: 30px;">
-                <h1>There is more than just console.log();</h1>
-<p><sup><em>21-06-2023</em><sup></p>
+
+<header>
+  <a class="brand" href="/" aria-label="Kwanele home"><img src="/profile.webp" width="36" height="36" alt=""> Kwanele</a>
+  <nav aria-label="Main">
+    
+    <a href="/posts/" aria-current="true">Writing</a>
+    
+    <a href="/projects/" >Projects</a>
+    
+    <a href="/about/" >About</a>
+    
+    <a href="/now/" >Now</a>
+    
+    <a href="/contact/" >Contact</a>
+    
+  </nav>
+</header>
+<main class="tech detail">
+  
+  <a class="back" href="/posts/">← All writing</a>
+  
+  <article><h1>There is more than just console.log();</h1>
+<p><sup><em>21-06-2023</em></sup></p>
 <p>Almost every javascript developer uses <code>console.log</code> in every script they write, and it does the job pretty well; logging anything in the console.</p>
 <p>However, When debugging code with the console you have to know the difference between the standard output (stdout) and the standard error (stderr). By just observing the names you can tell that general outputs are displayed in stdout and then errors are displayed in stderr.</p>
 <p>When you are debugging with the console, it is significantly important to customize your console outputs; This will make fixing your code simpler and faster.
@@ -58,22 +55,13 @@ The output;
 <p>This makes debugging easier because you can now differentiate between errors, warnings, and just logs.</p>
 <p>If a log is not the desired output use <code>console.error()</code>, If it's a warning use <code>console.warn()</code>.</p>
 <p>Give <code>console.log()</code> a break!</p>
+</article>
 
-            </div>
-        </section>
-    </main>
-    <footer class="footer">
-        <div class="links">
-            <a href="/">Home</a>
-            <a href="/posts">Blog</a>
-            <a href="/projects">Projects</a>
-            <a href="/about">About</a>
-            <a href="/contact">Contact</a>
-            <a href="https://github.com/coderkwan" target="_blank">Github</a>
-        </div>
-    </footer>
-    <script src="/script.js"></script>
-    <script src="/subscribe.js"></script>
+</main>
+<footer>
+  <span>© Kwanele Gamedze</span>
+  <nav aria-label="Social"><a href="https://github.com/coderkwan">GitHub ↗</a><a href="https://linkedin.com/in/kwanelegamedze">LinkedIn ↗</a><a href="https://twitter.com/coderkwan">Twitter ↗</a></nav>
+</footer>
+
 </body>
-
 </html>

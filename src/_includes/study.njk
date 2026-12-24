@@ -1,0 +1,44 @@
+---
+layout: base.njk
+---
+{% set ordered = projects | showcase %}
+{% for item in ordered %}
+{% if item.slug == slug %}
+<article class="study">
+  <small>{{ item.category }} · Case study</small>
+  <h1>{{ item.title }}</h1>
+  <p class="brief">{{ item.description }}</p>
+  {% include "project-links.njk" %}
+  <a class="screen" href="/assets/projects/{{ slug }}.{% if item.live %}jpg{% else %}webp{% endif %}" aria-label="Open full-size preview">
+    {% include "preview.njk" %}
+  </a>
+  <div class="story">
+    <div>{{ content | safe }}</div>
+    <dl>
+      {% for label, values in item.facts %}
+      <dt>{{ label }}</dt><dd>{{ values | join(', ') }}</dd>
+      {% endfor %}
+    </dl>
+  </div>
+  {% if item.phone or item.live %}
+  <h2>Project gallery</h2>
+  <div class="gallery">
+    {% for variant in ['','phone'] %}
+    {% if (variant and item.phone) or (not variant and item.live) %}
+    {% set image = '/assets/projects/' + slug + variant + '.webp' %}
+    <a href="{{ image }}"><img loading="lazy" src="{{ image }}" alt="{{ item.title }} {% if variant %}mobile{% else %}desktop{% endif %} mockup">{% if variant %}Mobile{% else %}Desktop{% endif %} ↗</a>
+    {% endif %}
+    {% endfor %}
+  </div>
+  {% endif %}
+  <div class="references">
+    <small>Project contacts</small>
+    <a href="{{ item.site }}">{{ item.site | replace('https://','') }} ↗</a>
+    {% if not item.live %}<span>Original address · unavailable during review</span>{% endif %}
+    <a href="mailto:{{ item.email }}">{{ item.email }}</a>
+  </div>
+  {% set next = ordered[loop.index] or ordered[0] %}
+  <div class="closing"><a class="btn" href="/contact/">Let’s work together →</a><a href="/projects/{{ next.slug }}/">Next project · {{ next.title }} →</a></div>
+</article>
+{% endif %}
+{% endfor %}

@@ -1,0 +1,207 @@
+[
+  {
+    "slug": "superscripted",
+    "type": "Website",
+    "category": "Modeling",
+    "title": "Super Scripted Ink",
+    "description": "A portfolio for a modelling agency in Eswatini, designed to introduce the agency and its services to prospective clients.",
+    "site": "https://superscriptedink.com",
+    "email": "info@superscriptedink.com",
+    "video": "https://files.catbox.moe/kga05f.mp4",
+    "stack": [
+      "Next.js",
+      "Tailwind CSS",
+      "Vercel"
+    ],
+    "facts": {
+      "Industry": [
+        "Modeling, Business"
+      ],
+      "Solutions": [
+        "Web design",
+        "Web development"
+      ],
+      "Country": [
+        "Eswatini"
+      ]
+    },
+    "live": false,
+    "phone": true
+  },
+  {
+    "slug": "shipsmart",
+    "type": "Website",
+    "category": "Courier",
+    "title": "Ship Smart Freight",
+    "description": "A courier website that helps customers explore shipping services between South Africa and Eswatini and request a quote.",
+    "site": "https://shipsmartfreight.co",
+    "email": "info@shipsmartfreight.co",
+    "video": "https://files.catbox.moe/kjbukw.mp4",
+    "stack": [
+      "Next.js",
+      "Tailwind CSS",
+      "Vercel"
+    ],
+    "facts": {
+      "Industry": [
+        "Shipment, Courier Services"
+      ],
+      "Solutions": [
+        "Web design",
+        "Web development"
+      ],
+      "Country": [
+        "Eswatini"
+      ]
+    },
+    "live": true,
+    "phone": true
+  },
+  {
+    "slug": "c4c",
+    "type": "Website",
+    "category": "Nonprofit",
+    "title": "Caring For Carers",
+    "description": "A website for a Christian nonprofit that explains its mission and shows visitors how to support its work.",
+    "site": "https://caring4carers.org",
+    "email": "info@caring4carers.org",
+    "video": "https://files.catbox.moe/773ljw.mp4",
+    "stack": [
+      "Next.js",
+      "Tailwind CSS",
+      "Vercel"
+    ],
+    "facts": {
+      "Industry": [
+        "Christianity, Charity"
+      ],
+      "Solutions": [
+        "Web design",
+        "Web development"
+      ],
+      "Country": [
+        "Eswatini"
+      ]
+    },
+    "live": false,
+    "phone": true
+  },
+  {
+    "slug": "ptiforex",
+    "type": "Website",
+    "category": "Finance",
+    "title": "Pti Forex",
+    "description": "A learning platform where aspiring traders can explore forex courses and learn about investing.",
+    "site": "https://ptiforex.vercel.app",
+    "email": "admin@ptiforex.co",
+    "video": "https://files.catbox.moe/hngybi.mp4",
+    "stack": [
+      "Next.js",
+      "Tailwind CSS",
+      "Supabase",
+      "Vercel"
+    ],
+    "facts": {
+      "Industry": [
+        "Forex Trading, Education"
+      ],
+      "Solutions": [
+        "Web design",
+        "Web development"
+      ],
+      "Country": [
+        "Eswatini"
+      ]
+    },
+    "live": true,
+    "phone": true
+  },
+  {
+    "slug": "mealsoff",
+    "type": "Website",
+    "category": "Food",
+    "title": "Meals Off",
+    "description": "A recipe discovery site for browsing meals by region or category, with ingredients and cooking tutorials.",
+    "site": "https://mealsoff.vercel.app",
+    "email": "info@mealsoff.vercel.app",
+    "video": "https://files.catbox.moe/jbnrqt.mp4",
+    "stack": [
+      "Next.js",
+      "Tailwind CSS",
+      "Vercel"
+    ],
+    "facts": {
+      "Industry": [
+        "Food, Cooking"
+      ],
+      "Solutions": [
+        "Web design",
+        "Web development"
+      ],
+      "Country": [
+        "Eswatini"
+      ]
+    },
+    "live": true,
+    "phone": true
+  },
+  {
+    "slug": "foundcoder",
+    "type": "Website",
+    "category": "Jobs",
+    "title": "Found Coder",
+    "description": "A hiring platform where developers showcase their skills and recruiters find candidates.",
+    "site": "https://foundcoder.vercel.app",
+    "email": "info@foundcoder.vercel.app",
+    "video": "https://files.catbox.moe/4xt8wq.mp4",
+    "stack": [
+      "Next.js",
+      "Express.js",
+      "Tailwind CSS",
+      "Vercel"
+    ],
+    "facts": {
+      "Industry": [
+        "Hiring, Porfolio"
+      ],
+      "Solutions": [
+        "Web design",
+        "Web development"
+      ],
+      "Country": [
+        "Eswatini"
+      ]
+    },
+    "live": true,
+    "phone": true
+  },
+  {
+    "slug": "apiyzer",
+    "type": "Website",
+    "category": "Tools",
+    "title": "APIyzer",
+    "description": "A lightweight REST client for sending requests, editing headers and inspecting responses in one view.",
+    "site": "https://apiyzer.vercel.app",
+    "email": "info@apiyzer.vercel.app",
+    "video": "https://files.catbox.moe/xxhmud.mp4",
+    "stack": [
+      "JavaScript",
+      "HTML/CSS",
+      "Vercel"
+    ],
+    "facts": {
+      "Industry": [
+        "API, tools"
+      ],
+      "Solutions": [
+        "Web design",
+        "Web development"
+      ],
+      "Country": [
+        "Eswatini"
+      ]
+    },
+    "live": true,
+    "phone": false
+  }
+]

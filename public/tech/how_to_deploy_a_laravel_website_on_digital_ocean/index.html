@@ -1,22 +1,12 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>How to deploy a Laravel website on Digital Ocean</title>
-    <meta name="description" content=This is a walk through tutorial on how to deploy a Laravel website on Digital Ocean>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="/styles.css">
-    <link rel="stylesheet" href="/styles/blog.css">
-</head>
-
-
-<!-- Google tag (gtag.js) -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to deploy a Laravel website on Digital Ocean</title>
+  <meta name="description" content="This is a walk through tutorial on how to deploy a Laravel website on Digital Ocean">
+  <link rel="stylesheet" href="/styles.css">
+  <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV1BT9D6NB"></script>
 <script>
     window.dataLayer = window.dataLayer || [];
@@ -25,24 +15,31 @@
 
     gtag('config', 'G-BV1BT9D6NB');
 </script>
-
-
+</head>
 <body>
-    <main>
-        <nav class="navbar">
-            <div class="links">
-                <a href="/">Home</a>
-                <a href="/posts">Blog</a>
-                <a href="/projects">Projects</a>
-                <a href="/about">About</a>
-                <a href="/contact">Contact</a>
-                <a href="https://github.com/coderkwan" target="_blank">Github</a>
-            </div>
-        </nav>
-        <section class="each-post-page">
-            <div style="border-bottom: 1px solid gray; padding-bottom: 30px;">
-                <h1>How to deploy a Laravel website on Digital Ocean</h1>
-<p><sup><em>08-03-2024</em><sup></p>
+
+<header>
+  <a class="brand" href="/" aria-label="Kwanele home"><img src="/profile.webp" width="36" height="36" alt=""> Kwanele</a>
+  <nav aria-label="Main">
+    
+    <a href="/posts/" aria-current="true">Writing</a>
+    
+    <a href="/projects/" >Projects</a>
+    
+    <a href="/about/" >About</a>
+    
+    <a href="/now/" >Now</a>
+    
+    <a href="/contact/" >Contact</a>
+    
+  </nav>
+</header>
+<main class="tech detail">
+  
+  <a class="back" href="/posts/">← All writing</a>
+  
+  <article><h1>How to deploy a Laravel website on Digital Ocean</h1>
+<p><sup><em>08-03-2024</em></sup></p>
 <p>This post assumes that you already know the basics of Laravel and you have a Digital Ocean's account. If you don't have an account; <a href="https://m.do.co/c/1e4c77d1fc93">sign up</a> ( there are some free credits, no need to pay at first. ). And to learn more about Laravel; check their awesome <a href="https://Laravel.com/docs">docs</a>.</p>
 <h2>Set up a Laravel app</h2>
 <p>First let's create a Laravel app. You can skip this part if you already have an app built, and just focus on the next configuration steps.</p>
@@ -116,22 +113,13 @@ Boom! Your Laravel app is deployed on Digital Ocean, and it's up an running!</p>
 Below your project click console and type the desired commands.</p>
 <p><img src="/assets/posts/13.png" alt="" title="deploy laravel on digital ocean"></p>
 <p>This demo project is also on <a href="https://github.com/coderkwan/my_cool_app">github</a>.</p>
+</article>
 
-            </div>
-        </section>
-    </main>
-    <footer class="footer">
-        <div class="links">
-            <a href="/">Home</a>
-            <a href="/posts">Blog</a>
-            <a href="/projects">Projects</a>
-            <a href="/about">About</a>
-            <a href="/contact">Contact</a>
-            <a href="https://github.com/coderkwan" target="_blank">Github</a>
-        </div>
-    </footer>
-    <script src="/script.js"></script>
-    <script src="/subscribe.js"></script>
+</main>
+<footer>
+  <span>© Kwanele Gamedze</span>
+  <nav aria-label="Social"><a href="https://github.com/coderkwan">GitHub ↗</a><a href="https://linkedin.com/in/kwanelegamedze">LinkedIn ↗</a><a href="https://twitter.com/coderkwan">Twitter ↗</a></nav>
+</footer>
+
 </body>
-
 </html>

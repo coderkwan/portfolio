@@ -1,22 +1,12 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My honest take on Code Igniter!</title>
-    <meta name="description" content=My worst experiance since i started writting code.>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="/styles.css">
-    <link rel="stylesheet" href="/styles/blog.css">
-</head>
-
-
-<!-- Google tag (gtag.js) -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My honest take on Code Igniter!</title>
+  <meta name="description" content="My worst experiance since i started writting code.">
+  <link rel="stylesheet" href="/styles.css">
+  <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV1BT9D6NB"></script>
 <script>
     window.dataLayer = window.dataLayer || [];
@@ -25,24 +15,31 @@
 
     gtag('config', 'G-BV1BT9D6NB');
 </script>
-
-
+</head>
 <body>
-    <main>
-        <nav class="navbar">
-            <div class="links">
-                <a href="/">Home</a>
-                <a href="/posts">Blog</a>
-                <a href="/projects">Projects</a>
-                <a href="/about">About</a>
-                <a href="/contact">Contact</a>
-                <a href="https://github.com/coderkwan" target="_blank">Github</a>
-            </div>
-        </nav>
-        <section class="each-post-page">
-            <div style="border-bottom: 1px solid gray; padding-bottom: 30px;">
-                <h1>My honest take on Code Igniter!</h1>
-<p><sup><em>12-06-2023</em><sup></p>
+
+<header>
+  <a class="brand" href="/" aria-label="Kwanele home"><img src="/profile.webp" width="36" height="36" alt=""> Kwanele</a>
+  <nav aria-label="Main">
+    
+    <a href="/posts/" aria-current="true">Writing</a>
+    
+    <a href="/projects/" >Projects</a>
+    
+    <a href="/about/" >About</a>
+    
+    <a href="/now/" >Now</a>
+    
+    <a href="/contact/" >Contact</a>
+    
+  </nav>
+</header>
+<main class="tech detail">
+  
+  <a class="back" href="/posts/">← All writing</a>
+  
+  <article><h1>My honest take on Code Igniter!</h1>
+<p><sup><em>12-06-2023</em></sup></p>
 <p>I just finished building a simple <a href="https://github.com/coderkwan/todoIgniter">CRUD app</a> with code igniter, yes that php framework nobody mentions on Twitter. I started checking their site and reading the docs two weeks ago after I heard some developers praising it's simplicity.</p>
 <p>As I do when learning any frameworks, I first go through the docs and see if I can understand anything without having to code it down. Usually, this technique works and helps me understand quickly when I am now learning the framework through building a simple app, Usually a <a href="https://github.com/coderkwan/todoIgniter">CRUD app</a>.</p>
 <p>As I went through the docs I was not impressed, there was so much lack of clarity. The documentation is not pleasingly structured. It takes a while to find what you are looking for. One obvious issue is that the search is not dynamic, You are sent to another page to view search results. Why are the results not displayed on a pop-up? Imagine searching for something and being referred to another page only to figure out that the results don't include what you are looking for. There are a lot of tools like Algolia which can make this simple.</p>
@@ -58,22 +55,13 @@
 <p>When you have to rely on Google and have to re-read your entire codebase for debugging, it consumes a lot of time, and it's not worth it. Especially when there are alternatives. As I was building this simple <a href="https://github.com/coderkwan/todoIgniter">CRUD app</a> I had to create the Database table and columns manually because I failed to run migrations, and spent almost 2 hours trying to get it to work. I failed. Why was it hard; code igniter never outputs an error message, It just shows me that migrates are complete.</p>
 <p><img src="/assets/posts/migrate.png" alt="" title="whoops"></p>
 <p>Obviously, I approached Code Igniter with an attitude because I have, before, tested the goodness of Laravel which I am a big fan of despite not using it in any live project. And code Igniter exceeded my expectations of it being incompetent, it is indeed beyond bad.</p>
+</article>
 
-            </div>
-        </section>
-    </main>
-    <footer class="footer">
-        <div class="links">
-            <a href="/">Home</a>
-            <a href="/posts">Blog</a>
-            <a href="/projects">Projects</a>
-            <a href="/about">About</a>
-            <a href="/contact">Contact</a>
-            <a href="https://github.com/coderkwan" target="_blank">Github</a>
-        </div>
-    </footer>
-    <script src="/script.js"></script>
-    <script src="/subscribe.js"></script>
+</main>
+<footer>
+  <span>© Kwanele Gamedze</span>
+  <nav aria-label="Social"><a href="https://github.com/coderkwan">GitHub ↗</a><a href="https://linkedin.com/in/kwanelegamedze">LinkedIn ↗</a><a href="https://twitter.com/coderkwan">Twitter ↗</a></nav>
+</footer>
+
 </body>
-
 </html>

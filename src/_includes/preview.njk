@@ -1,0 +1,1 @@
+<img class="{% if not item.live %}archive{% endif %}" src="/assets/projects/{{ item.slug }}.{% if item.live %}jpg{% else %}webp{% endif %}" alt="{{ item.title }} desktop preview" {% if loop.index > 1 and not slug %}loading="lazy"{% endif %}>

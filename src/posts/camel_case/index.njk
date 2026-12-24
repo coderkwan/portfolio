@@ -1,0 +1,30 @@
+---
+layout: base.njk
+title: "My case against camelCase"
+permalink: "/posts/camel_case/index.html"
+eleventyExcludeFromCollections: true
+---
+{% raw %}
+<section class="each-post-page">
+            <div style="border-bottom: 1px solid gray; padding-bottom: 30px;">
+                <h1>My case against camelCase</h1>
+<p><sup><em>26-09-2023</em><sup></p>
+<p>I haven't been thinking much about how I name my variables. I was just flowing with the community or sometimes using the conversion already applied in the codebase am working on.
+When writing Python, I usually use <code>snake_case</code> and when writing JavaScript, it's mostly <code>camelCase</code> as it is the most common naming conversion in the JS community.</p>
+<p>Personally, I find <code>camelCase</code> a bad naming conversion; simply because it slows me down when reading code. It's just hard to read WordsWhichAreTiedTogether.</p>
+<p>It's easier to read <code>display_values</code> than to read <code>displayValues</code>.</p>
+<p>When browsing through a huge codebase and trying to understand how the code works; <code>snake_case</code> will make things better. That's why we have spaces between every word in our English grammar, it improves readability.</p>
+
+            </div>
+            <div class="hero_form" style="margin-top: 80px;">
+                <form id="subscribe_form">
+                    <div class="field">
+                        <label for="email">Get a mini-essay every Monday, Join My Newsletter!</label>
+                        <input class="input" type="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <button class="btn" type="submit">Subscribe</button>
+                    <p id="form_update" style="display: none; font-size:16px"></p>
+                </form>
+            </div>
+        </section>
+{% endraw %}

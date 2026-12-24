@@ -1,0 +1,9 @@
+<ul class="stack" aria-label="Technology stack">
+  {% for technology in item.stack %}<li>{{ technology }}</li>{% endfor %}
+</ul>
+<div class="actions">
+  {% if not slug %}<a class="btn" href="/projects/{{ item.slug }}/">View case study →</a>{% endif %}
+  {% if item.live %}<a href="{{ item.site }}" target="_blank" rel="noopener">Visit website ↗</a>{% endif %}
+  {% if item.source %}<a href="{{ item.source }}" target="_blank" rel="noopener">Source code ↗</a>{% endif %}
+  {% if slug %}<a href="{{ item.video }}" target="_blank" rel="noopener">Watch demo ↗</a>{% endif %}
+</div>

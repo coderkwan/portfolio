@@ -1,0 +1,12 @@
+---
+layout: base.njk
+title: Writing by Kwanele Gamedze
+eleventyExcludeFromCollections: true
+---
+<h1>Writing</h1>
+<div class="section"><h2>Essays</h2><a href="#tech">Technical writing ↓</a></div>
+{% set entries = collections.posts | reverse %}
+{% include "list.njk" %}
+<div class="section" id="tech"><h2>Technical writing</h2></div>
+{% set entries = collections.technical | reverse %}
+{% include "list.njk" %}

@@ -1,0 +1,6 @@
+{% for post in entries %}
+<a class="entry" href="{{ post.url }}">
+  <span>{{ post.data.title }}</span>
+  <time>{{ post.data.dat | shortDate }}</time>
+</a>
+{% endfor %}

@@ -1,23 +1,12 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact coderkwan - Kwanele Gamedze</title>
-    <meta name="description"
-        content="Who is Kwanele Gamedze, who is coderkwan? This is the page that tells everything you need to know about Kwanele Gamedze who goes by the alias of coderkwan. He is a programmer who also loves writting, reading and learning the piano." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
-        rel="stylesheet" />
-    <link rel="stylesheet" href="/styles.css" />
-    <link rel="stylesheet" href="/styles/contact.css" />
-</head>
-
-
-<!-- Google tag (gtag.js) -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact coderkwan - Kwanele Gamedze</title>
+  <meta name="description" content="Contact coderkwan - Kwanele Gamedze">
+  <link rel="stylesheet" href="/styles.css">
+  <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV1BT9D6NB"></script>
 <script>
     window.dataLayer = window.dataLayer || [];
@@ -26,37 +15,45 @@
 
     gtag('config', 'G-BV1BT9D6NB');
 </script>
+</head>
+<body>
 
-
-<body id="bd">
-    <main>
-        <nav class="navbar">
-            <div class="links">
-                <a href="/">Home</a>
-                <a href="/posts">Blog</a>
-                <a href="/projects">Projects</a>
-                <a href="/about">About</a>
-                <a href="/contact">Contact</a>
-                <a href="https://github.com/coderkwan" target="_blank">Github</a>
-            </div>
-        </nav>
-        <section class="contact">
+<header>
+  <a class="brand" href="/" aria-label="Kwanele home"><img src="/profile.webp" width="36" height="36" alt=""> Kwanele</a>
+  <nav aria-label="Main">
+    
+    <a href="/posts/" >Writing</a>
+    
+    <a href="/projects/" >Projects</a>
+    
+    <a href="/about/" >About</a>
+    
+    <a href="/now/" >Now</a>
+    
+    <a href="/contact/" aria-current="true">Contact</a>
+    
+  </nav>
+</header>
+<main class="contact ">
+  
+  
+<section class="contact">
             <div class="text">
                 <h1>Let's Talk</h1>
-                <p>Or you can send me an email: <em>kwanele at gamedze dot com.</em></p>
+                <p>Or you can send me an email: <a href="mailto:kwanele@gamedze.com">kwanele at gamedze dot com.</a></p>
             </div>
             <form id="contact_form">
                 <div class="form_element">
                     <label for="name">Full name</label>
-                    <input required type="text" name="name">
+                    <input required type="text" id="name" name="name">
                 </div>
                 <div class="form_element">
-                    <label for="name">Email</label>
-                    <input required type="email" name="email">
+                    <label for="email">Email</label>
+                    <input required type="email" id="email" name="email">
                 </div>
                 <div class="form_element">
-                    <label for="name">Message</label>
-                    <textarea required name="message" cols="30" rows="3"></textarea>
+                    <label for="message">Message</label>
+                    <textarea required id="message" name="message" cols="30" rows="3"></textarea>
                 </div>
                 <button type="submit" class="btn">Send Message</button>
             </form>
@@ -65,18 +62,13 @@
                 <p>I will respond as soon as possible!</p>
             </div>
         </section>
-    </main>
-    <footer class="footer">
-        <div class="links">
-            <a href="/">Home</a>
-            <a href="/posts">Blog</a>
-            <a href="/projects">Projects</a>
-            <a href="/about">About</a>
-            <a href="/contact">Contact</a>
-            <a href="https://github.com/coderkwan" target="_blank">Github</a>
-    </footer>
-    <script src="/script.js"></script>
-    <script src="/contact.js"></script>
-</body>
 
+
+</main>
+<footer>
+  <span>© Kwanele Gamedze</span>
+  <nav aria-label="Social"><a href="https://github.com/coderkwan">GitHub ↗</a><a href="https://linkedin.com/in/kwanelegamedze">LinkedIn ↗</a><a href="https://twitter.com/coderkwan">Twitter ↗</a></nav>
+</footer>
+<script src="/contact.js"></script>
+</body>
 </html>

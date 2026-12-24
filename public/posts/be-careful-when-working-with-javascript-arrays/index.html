@@ -1,22 +1,12 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Be careful when working with JavaScript arrays!</title>
-    <meta name="description" content=Javascript array methods don&#39;t do what you think they do!>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="/styles.css">
-    <link rel="stylesheet" href="/styles/blog.css">
-</head>
-
-
-<!-- Google tag (gtag.js) -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Be careful when working with JavaScript arrays!</title>
+  <meta name="description" content="Be careful when working with JavaScript arrays!">
+  <link rel="stylesheet" href="/styles.css">
+  <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV1BT9D6NB"></script>
 <script>
     window.dataLayer = window.dataLayer || [];
@@ -25,54 +15,34 @@
 
     gtag('config', 'G-BV1BT9D6NB');
 </script>
-
-
+</head>
 <body>
-    <main>
-        <nav class="navbar">
-            <a href="/" class="logo">
-                <img src="/assets/twitter-avater.webp" alt="Kwanele Gamedze - coderkwan" />
-            </a>
-            <div class="links">
-                <a href="/posts">Blog</a>
-                <a href="/projects">Projects</a>
-                <a href="/about">About</a>
-                <a href="/contact">Contact</a>
-            </div>
-            <div class="links">
-                <a href="https://github.com/coderkwan" target="_blank"><img src="/assets/github.png" alt="github" /></a>
-                <a href="https://linkedin.com/in/kwanelegamedze" target="_blank"><img src="/assets/linkedin.png"
-                        alt="linkedin" /></a>
-                <a href="https://twitter.com/coderkwan" target="_blank"><img src="/assets/twitter.png"
-                        alt="twitter" /></a>
-            </div>
-            <div class="menu_icon" id="menu_icon">
-                <img src="/assets/menu.png" alt="menu">
-            </div>
-            <div class="close_menu_icon" id="close_menu_icon">
-                <img src="/assets/close.png" alt="close menu">
-            </div>
-            <div id="mobile_nav">
-                <div class="mobile_links text">
-                    <a href="/posts">Blog</a>
-                    <a href="/projects">Projects</a>
-                    <a href="/about">About</a>
-                    <a href="/contact">Contact</a>
-                </div>
-                <div class="mobile_links social">
-                    <a href="https://github.com/coderkwan" target="_blank"><img src="/assets/github.png"
-                            alt="github" /></a>
-                    <a href="https://linkedin.com/in/kwanelegamedze" target="_blank"><img src="/assets/linkedin.png"
-                            alt="linkedin" /></a>
-                    <a href="https://twitter.com/coderkwan" target="_blank"><img src="/assets/twitter.png"
-                            alt="twitter" /></a>
-                </div>
-            </div>
-        </nav>
-        <section class="each-post-page">
+
+<header>
+  <a class="brand" href="/" aria-label="Kwanele home"><img src="/profile.webp" width="36" height="36" alt=""> Kwanele</a>
+  <nav aria-label="Main">
+    
+    <a href="/posts/" aria-current="true">Writing</a>
+    
+    <a href="/projects/" >Projects</a>
+    
+    <a href="/about/" >About</a>
+    
+    <a href="/now/" >Now</a>
+    
+    <a href="/contact/" >Contact</a>
+    
+  </nav>
+</header>
+<main class="posts detail">
+  
+  <a class="back" href="/posts/">← All writing</a>
+  
+  
+<section class="each-post-page">
             <div style="border-bottom: 1px solid gray; padding-bottom: 30px;">
                 <h1>Be careful when working with JavaScript arrays!</h1>
-<p><sup><em>27-05-2023</em><sup></p>
+<p><sup><em>27-05-2023</em></sup></p>
 <p>As JavaScript developers, we work with arrays a lot. most of our data is represented in an array format. Whether in frameworks, libraries, or Vannila javascript we are always working with arrays. It is important to understand how arrays work before we shoot ourselves in the foot.</p>
 <p>Dealing with arrays in javascript seems like an easy task a lot of us easily understand how to create arrays modify arrays and create copies of arrays. The last part; copying arrays is very crucial because there is a lot going on under the hood. You should be very careful when duplicating or copying arrays, mostly <em>arrays of objects</em>.</p>
 <p><img src="/assets/posts/shallow-copies1.png" alt="Javascript arrays of objects!"></p>
@@ -99,24 +69,13 @@ It's because we only created a <strong>shallow copy</strong> (the contents are a
                 </form>
             </div>
         </section>
-    </main>
-    <footer class="footer">
-        <div class="links">
-            <a href="/">Home</a>
-            <a href="/posts">Blog</a>
-            <a href="/projects">Projects</a>
-            <a href="/about">About</a>
-            <a href="/contact">Contact</a>
-        </div>
-        <div class="links">
-            <a href="https://github.com/coderkwan" target="_blank"><img src="/assets/github.png" alt="github" /></a>
-            <a href="https://linkedin.com/in/kwanelegamedze" target="_blank"><img src="/assets/linkedin.png"
-                    alt="linkedin" /></a>
-            <a href="https://twitter.com/coderkwan" target="_blank"><img src="/assets/twitter.png" alt="twitter" /></a>
-        </div>
-    </footer>
-    <script src="/script.js"></script>
-    <script src="/subscribe.js"></script>
-</body>
 
+
+</main>
+<footer>
+  <span>© Kwanele Gamedze</span>
+  <nav aria-label="Social"><a href="https://github.com/coderkwan">GitHub ↗</a><a href="https://linkedin.com/in/kwanelegamedze">LinkedIn ↗</a><a href="https://twitter.com/coderkwan">Twitter ↗</a></nav>
+</footer>
+
+</body>
 </html>

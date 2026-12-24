@@ -1,0 +1,33 @@
+---
+layout: base.njk
+title: "Contact coderkwan - Kwanele Gamedze"
+permalink: "/contact/index.html"
+eleventyExcludeFromCollections: true
+---
+{% raw %}
+<section class="contact">
+            <div class="text">
+                <h1>Let's Talk</h1>
+                <p>Or you can send me an email: <a href="mailto:kwanele@gamedze.com">kwanele at gamedze dot com.</a></p>
+            </div>
+            <form id="contact_form">
+                <div class="form_element">
+                    <label for="name">Full name</label>
+                    <input required type="text" id="name" name="name">
+                </div>
+                <div class="form_element">
+                    <label for="email">Email</label>
+                    <input required type="email" id="email" name="email">
+                </div>
+                <div class="form_element">
+                    <label for="message">Message</label>
+                    <textarea required id="message" name="message" cols="30" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+            <div>
+                <p id="form_update" style="display: none; text-align: center; justify-content: center;"></p>
+                <p>I will respond as soon as possible!</p>
+            </div>
+        </section>
+{% endraw %}

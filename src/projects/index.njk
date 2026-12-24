@@ -1,0 +1,18 @@
+---
+layout: base.njk
+title: Projects by Kwanele Gamedze
+---
+<div class="folio-heading"><h1>Projects</h1><small>{{ projects.length }} case studies</small></div>
+{% for item in projects | showcase %}
+<article class="showcase">
+  <div class="project-title">
+    <small>0{{ loop.index }} / {{ item.category }}</small>
+    <h2><a href="/projects/{{ item.slug }}/">{{ item.title }}</a></h2>
+  </div>
+  <a class="screen" href="/projects/{{ item.slug }}/" aria-label="Read the {{ item.title }} case study">
+    {% include "preview.njk" %}
+  </a>
+  <p class="brief">{{ item.description }}</p>
+  {% include "project-links.njk" %}
+</article>
+{% endfor %}

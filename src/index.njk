@@ -1,0 +1,31 @@
+---
+layout: base.njk
+title: Kwanele Gamedze — Programmer and writer
+desc: I build websites, write essays and study Medical Laboratory Science in Eswatini.
+---
+<section class="intro">
+  <div>
+    <h1>Hi, I’m <span>Kwanele.</span></h1>
+    <p>I’m a programmer, writer and Medical Laboratory Science student. I build <a href="/projects/">websites</a> and write <a href="/posts/">essays</a> about life, work and the things I’m figuring out along the way.</p>
+    <a class="more" href="/about/">More about me →</a>
+  </div>
+  <figure>
+    <img src="/profile.webp" alt="Kwanele Gamedze">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 41 Q20 25 23 20 M24 50 L51 32 M31 60 Q48 56 59 56"/></svg>
+  </figure>
+</section>
+<section>
+  <div class="section"><h2>Selected writing</h2><a href="/posts/">All writing →</a></div>
+  {% set entries = [] %}
+  {% for post in collections.posts | reverse %}
+    {% if post.fileSlug in ['too_much_info','work_never_ends','good_life'] %}{% set ignored = entries.push(post) %}{% endif %}
+  {% endfor %}
+  {% include "list.njk" %}
+</section>
+<section>
+  <div class="section"><h2>Selected projects</h2><a href="/projects/">All projects →</a></div>
+  {% set items = [projects[1], projects[6]] %}
+  {% include "cards.njk" %}
+</section>
+<section class="section"><h2>Life lately</h2><a href="/now/">My Now page →</a></section>
+<p>Notes on what I’m learning and reading, last updated in December 2024.</p>

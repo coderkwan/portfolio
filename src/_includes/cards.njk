@@ -1,0 +1,10 @@
+<div class="cards">
+{% for item in items %}
+  <a href="/projects/{{ item.slug }}/">
+    <img src="/assets/projects/{{ item.slug }}.{% if item.live %}jpg{% else %}webp{% endif %}" loading="lazy" alt="">
+    <small>{{ item.type }} · {{ item.category }}</small>
+    <h3>{{ item.title }} →</h3>
+    <p>{{ item.description }}</p>
+  </a>
+{% endfor %}
+</div>

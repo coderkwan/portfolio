@@ -1,22 +1,12 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Why did you choose that framework?</title>
-    <meta name="description" content=We have a bunch of choices to choose from but...>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="/styles.css">
-    <link rel="stylesheet" href="/styles/blog.css">
-</head>
-
-
-<!-- Google tag (gtag.js) -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why did you choose that framework?</title>
+  <meta name="description" content="Why did you choose that framework?">
+  <link rel="stylesheet" href="/styles.css">
+  <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV1BT9D6NB"></script>
 <script>
     window.dataLayer = window.dataLayer || [];
@@ -25,54 +15,34 @@
 
     gtag('config', 'G-BV1BT9D6NB');
 </script>
-
-
+</head>
 <body>
-    <main>
-        <nav class="navbar">
-            <a href="/" class="logo">
-                <img src="/assets/twitter-avater.webp" alt="Kwanele Gamedze - coderkwan" />
-            </a>
-            <div class="links">
-                <a href="/posts">Blog</a>
-                <a href="/projects">Projects</a>
-                <a href="/about">About</a>
-                <a href="/contact">Contact</a>
-            </div>
-            <div class="links">
-                <a href="https://github.com/coderkwan" target="_blank"><img src="/assets/github.png" alt="github" /></a>
-                <a href="https://linkedin.com/in/kwanelegamedze" target="_blank"><img src="/assets/linkedin.png"
-                        alt="linkedin" /></a>
-                <a href="https://twitter.com/coderkwan" target="_blank"><img src="/assets/twitter.png"
-                        alt="twitter" /></a>
-            </div>
-            <div class="menu_icon" id="menu_icon">
-                <img src="/assets/menu.png" alt="menu">
-            </div>
-            <div class="close_menu_icon" id="close_menu_icon">
-                <img src="/assets/close.png" alt="close menu">
-            </div>
-            <div id="mobile_nav">
-                <div class="mobile_links text">
-                    <a href="/posts">Blog</a>
-                    <a href="/projects">Projects</a>
-                    <a href="/about">About</a>
-                    <a href="/contact">Contact</a>
-                </div>
-                <div class="mobile_links social">
-                    <a href="https://github.com/coderkwan" target="_blank"><img src="/assets/github.png"
-                            alt="github" /></a>
-                    <a href="https://linkedin.com/in/kwanelegamedze" target="_blank"><img src="/assets/linkedin.png"
-                            alt="linkedin" /></a>
-                    <a href="https://twitter.com/coderkwan" target="_blank"><img src="/assets/twitter.png"
-                            alt="twitter" /></a>
-                </div>
-            </div>
-        </nav>
-        <section class="each-post-page">
+
+<header>
+  <a class="brand" href="/" aria-label="Kwanele home"><img src="/profile.webp" width="36" height="36" alt=""> Kwanele</a>
+  <nav aria-label="Main">
+    
+    <a href="/posts/" aria-current="true">Writing</a>
+    
+    <a href="/projects/" >Projects</a>
+    
+    <a href="/about/" >About</a>
+    
+    <a href="/now/" >Now</a>
+    
+    <a href="/contact/" >Contact</a>
+    
+  </nav>
+</header>
+<main class="posts detail">
+  
+  <a class="back" href="/posts/">← All writing</a>
+  
+  
+<section class="each-post-page">
             <div style="border-bottom: 1px solid gray; padding-bottom: 30px;">
                 <h1>Why did you choose that framework?</h1>
-<p><sup><em>08-06-2023</em><sup></p>
+<p><sup><em>08-06-2023</em></sup></p>
 <p>When I began programming, I took the path recommended by many; learn HTML, CSS and JavaScript then a framework.
 The first 3 parts are straightforward without complications or alternatives <em>( when you want to be a web developer )</em>. But the framework part is where things get complicated, more especially because we have a bunch of options to choose from.</p>
 <p>However, when were are still learning we usually stumble upon a framework by accident. There is no logical reasoning behind our choice. It can be what our developer friends prescribed or maybe what we saw mentioned a bunch of times on twitter. I don't condemn the accidental way we choose our first framework, what do we even know, we were still newbies!</p>
@@ -94,24 +64,13 @@ If you are one of them check this; <a href="https://youmightnotneedjquery.com/">
                 </form>
             </div>
         </section>
-    </main>
-    <footer class="footer">
-        <div class="links">
-            <a href="/">Home</a>
-            <a href="/posts">Blog</a>
-            <a href="/projects">Projects</a>
-            <a href="/about">About</a>
-            <a href="/contact">Contact</a>
-        </div>
-        <div class="links">
-            <a href="https://github.com/coderkwan" target="_blank"><img src="/assets/github.png" alt="github" /></a>
-            <a href="https://linkedin.com/in/kwanelegamedze" target="_blank"><img src="/assets/linkedin.png"
-                    alt="linkedin" /></a>
-            <a href="https://twitter.com/coderkwan" target="_blank"><img src="/assets/twitter.png" alt="twitter" /></a>
-        </div>
-    </footer>
-    <script src="/script.js"></script>
-    <script src="/subscribe.js"></script>
-</body>
 
+
+</main>
+<footer>
+  <span>© Kwanele Gamedze</span>
+  <nav aria-label="Social"><a href="https://github.com/coderkwan">GitHub ↗</a><a href="https://linkedin.com/in/kwanelegamedze">LinkedIn ↗</a><a href="https://twitter.com/coderkwan">Twitter ↗</a></nav>
+</footer>
+
+</body>
 </html>
